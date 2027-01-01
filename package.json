@@ -14,14 +14,14 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
-    "@types/node": "^25.9.12",
+    "@biomejs/biome": "^2.6.12",
+    "@types/node": "^25.9.13",
     "@vitest/coverage-v8": "^5.1.2",
     "c8": "^12.0.0",
-    "tsdown": "^0.23.7",
+    "tsdown": "^0.23.13",
     "tslib": "^2.9.1",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@12.5.1+sha512.e3f305bc784a2bc89f5ad3b6138889470fae8d2af5f36b61216ec91c2c3d64089775f9de38aac331044ea40f245cb0d5666392dfdf65824e1907ef6a2c62de5f"
